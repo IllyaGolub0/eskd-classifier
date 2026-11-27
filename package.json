@@ -1,0 +1,28 @@
+{
+  "name": "eskd-classifier-web",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Оновлений веб-класифікатор ЄСКД з точним пошуком за ключовими словами та перевіреною ієрархією кодів",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "start": "node serve.mjs",
+    "test": "node scripts/test_search_accuracy.mjs",
+    "data:build": "python scripts/build_data.py",
+    "data:verify": "python scripts/verify_data.py"
+  },
+  "dependencies": {
+    "lucide-react": "^0.469.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7"
+  }
+}
